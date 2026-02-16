@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="box">
+<h2>Online Quiz</h2>
+
+<form action="/result" method="post">
+
+<p>1. Python is a?</p>
+<input type="radio" name="q1" value="Python">Programming Language<br>
+<input type="radio" name="q1" value="Animal">Animal<br>
+
+<p>2. Web page created using?</p>
+<input type="radio" name="q2" 
+value="HTML">HTML<br>
+<input type="radio" name="q2" value="Python">Python<br>
+
+<p>3. Styling language?</p>
+<input type="radio" name="q3" value="CSS">CSS<br>
+<input type="radio" name="q3" value="Java">Java<br><br>
+
+<p>4. python file extension is?</p>
+<input type="radio" name="q4" value="Python">.py<br>
+<input type="radio" name="q4" value="html">.html<br>
+
+<p>5. Who developed python?</p>
+<input type="radio" name="q5" value="Guido van rossum">Guido van rossum<br>
+<input type="radio" name="q5" value="james gosling">james gosling<br>
+
+<p>6. Which symbol is used for comments in python?</p>
+<input type="radio" name="q6" value="comment1">**<br>
+<input type="radio" name="q6" value="comment2">##<br>
+
+<p>7.CSS used for?</p>
+<input type="radio" name="q7" value="comment1">Database<br>
+<input type="radio" name="q7" value="comment2">styling web pages<br>
+
+<p>8. HTML stands for?</p>
+<input type="radio" name="q8" value="comment1">hypertext markup language<br>
+<input type="radio" name="q8" value="comment2">high text machine language<br>
+
+<p>9. Which func is used to print output in py?</p>
+<input type="radio" name="q9" value="comment1">echo()<br>
+<input type="radio" name="q9" value="comment2">print()<br>
+
+<p>10. Which data type is number?</p>
+<input type="radio" name="q10" value="comment1">int<br>
+<input type="radio" name="q10" value="comment2">list<br>
+
+<button type="submit">Submit Quiz</button>
+</form>
+
+<br>
+<a href="/logout">Logout</a>
+</div>
+</body>
+</html>
